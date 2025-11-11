@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🗑 Trash - Task Manager</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <h2>🗑 Trash</h2>
+    <div class="nav-right">
+      <button class="toggle-btn" id="themeToggle">Dark Mode</button>
+      <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div id="trashList"></div>
+    <a class="back-link" href="index.html">⬅ Back to Tasks</a>
+  </div>
+
+  <script src="./trash.js"></script>
+</body>
+</html>
